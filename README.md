@@ -10,7 +10,7 @@
 An elegant, interactive web-based single-page application built to express appreciation and friendship. The project features an interactive HTML5 Canvas animation where a user clicks a seed to sprout a heart-bearing tree, followed by a typewriter-rendered message and a real-time countdown timer to a special date.
 
 > [!NOTE]
-> This application is deployed and live at [loveu.vercel.app](https://loveu.vercel.app/).
+> This application is deployed and live at [mybestestfriend.vercel.app](https://mybestestfriend.vercel.app/).
 
 ---
 
