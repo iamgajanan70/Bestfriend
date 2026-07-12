@@ -16,7 +16,7 @@ An elegant, interactive web-based single-page application built to express appre
 
 ## ✨ Features
 
-- **Interactive Canvas Animation:** Click the center seed to trigger a multi-phase animation flow: growing the trunk, extending branches, and blooming with 700+ heart-shaped leaves.
+- **Interactive Canvas Animation:** Click the center seed (heart) to trigger a multi-phase animation flow: growing the trunk, extending branches, and blooming with 700+ heart-shaped leaves.
 - **Asynchronous Animation Sequencing:** Built using `Jscex` (JavaScript Compilation Extension) to write asynchronous workflows with smooth, sequential timing.
 - **Typewriter Effect:** Dynamically prints a personalized, heartwarming letter letter-by-letter.
 - **Real-Time Countdown Timer:** Tracks days, hours, minutes, and seconds relative to a target future event (e.g., birthday or anniversary).
@@ -38,14 +38,14 @@ An elegant, interactive web-based single-page application built to express appre
 ## 📂 Project Structure
 
 ```text
-├── index.html          # Main application page, Canvas container, & script controllers
-├── love.mp3            # Background audio asset (looping)
-└── Love_files/         # Asset and library folder
-    ├── default.css     # Structural and typography styling
-    ├── functions.js    # Auxiliary date formatting & math utilities
-    ├── love.js         # Canvas custom drawing classes (Tree, Seed, Branch, Bloom, Footer)
-    ├── jquery.min.js   # jQuery dependency
-    └── jscex*          # Jscex asynchronous runner library files
+├── index.html          # Main application page, Canvas container, & script controllers.
+├── love.mp3            # Background audio asset (looping).
+└── Love_files/         # Asset and library folder.
+    ├── default.css     # Structural and typography styling.
+    ├── functions.js    # Auxiliary date formatting & math utilities.
+    ├── love.js         # Canvas custom drawing classes (Tree, Seed, Branch, Bloom, Footer).
+    ├── jquery.min.js   # jQuery dependency.
+    └── jscex*          # Jscex asynchronous runner library files.
 ```
 
 ---
